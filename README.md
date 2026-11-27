@@ -1,3 +1,7 @@
+> *DEPRECATED*: This repository is deprecated and has moved to [aep-dev/aep-monorepo](https://github.com/aep-dev/aep-monorepo).
+>
+> Active development for `aepc` now lives in [aep-dev/aep-monorepo/aepc](https://github.com/aep-dev/aep-monorepo/tree/main/aepc).
+
 # aepc
 
 Generates AEP-compliant RPCs from proto messages. See the main README.md for usage.
